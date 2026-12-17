@@ -5,7 +5,7 @@ metadata:
   name: carshow-application
   namespace: nimbus-dev 
 spec:
-  replicas: 6
+  replicas: 2
   selector:
     matchLabels:
       app: carshow-application
