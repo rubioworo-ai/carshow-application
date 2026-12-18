@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: carshow-application
-          image: ghcr.io/rubioworo-ai/carshow-application:latest
+          image: quay.io/ubiowororuki/carshow-application:1.0.0
           ports:
             - containerPort: 3000
           imagePullPolicy: Always
