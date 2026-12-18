@@ -13,7 +13,7 @@ spec:
       author:
         email: rubioworo@gmail.com
         name: rubioworo-ai
-      messageTemplate: '{{range .Updated.Images}}{{println .}}{{end}}'
+      messageTemplate: '{{ .Changed.Summary }}'
   interval: 1m0s
   sourceRef:
     kind: GitRepository
