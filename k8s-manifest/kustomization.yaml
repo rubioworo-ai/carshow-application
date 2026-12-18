@@ -7,4 +7,4 @@ resources:
   - service.yaml
 images:
   - name: quay.io/ubiowororuki/carshow-application
-    newTag: quay.io/ubiowororuki/carshow-application:1.0.1 # {"$imagepolicy": "flux-system:carshow-app"}
+    newTag: 1.0.1 # {"$imagepolicy": "flux-system:carshow-app"}
