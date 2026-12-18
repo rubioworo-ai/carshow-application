@@ -11,13 +11,13 @@ spec:
         branch: main
     commit:
       author:
-        email: <your-email>
-        name: Rukevwe Ubioworo
+        email: rubioworo@gmail.com
+        name: rubioworo-ai
       messageTemplate: '{{range .Updated.Images}}{{println .}}{{end}}'
   interval: 1m0s
   sourceRef:
     kind: GitRepository
     name: flux-system
   update:
-    path: ./cluster/minikube
+    path: ./k8s-manifest
     strategy: Setters
