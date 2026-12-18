@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: carshow-application
-          image: quay.io/ubiowororuki/carshow-application:1.0.0
+          image: quay.io/ubiowororuki/carshow-application:1.0.1
           ports:
             - containerPort: 8080
           imagePullPolicy: Always
