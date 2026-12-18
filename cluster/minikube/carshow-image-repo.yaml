@@ -7,3 +7,5 @@ metadata:
 spec:
   image: quay.io/ubiowororuki/carshow-application
   interval: 1m0s
+  secretRef:
+    name: quay-auth
