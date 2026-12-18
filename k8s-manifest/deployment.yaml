@@ -13,6 +13,8 @@ spec:
       labels:
         app: carshow-application
     spec:
+      imagePullSecrets:
+        - name: quay-auth
       containers:
         - name: carshow-application
           image: quay.io/ubiowororuki/carshow-application:1.0.1
