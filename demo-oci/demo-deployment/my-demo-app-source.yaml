@@ -1,0 +1,14 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: demoapp
+  namespace: flux-system
+spec:
+  interval: 10s
+  provider: generic
+  ref:
+    tag: af263d6
+  secretRef:
+    name: quay-auth
+  url: oci://quay.io/ubiowororuki/demoapp
